@@ -43,7 +43,7 @@ print(answer)
 
 key4 = find_min()
 del dict[key4]
-key5 = find_min()
+key5 = find_min()                 
 del dict[key5]
 key6 = find_min()
 del dict[key6]
